@@ -2,7 +2,7 @@ import Yield from '../Yield';
 
 export const reduceYields = (
   yields: Yield[],
-  ...wantedYields: typeof Yield[]
+  ...wantedYields: (typeof Yield)[]
 ): number[] =>
   yields.reduce(
     (totals, currentYield) => {
