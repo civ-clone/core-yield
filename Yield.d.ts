@@ -2,7 +2,7 @@ import {
   DataObject,
   IDataObject,
 } from '@civ-clone/core-data-object/DataObject';
-export declare type YieldValue = [number, string];
+export type YieldValue = [number, string];
 export interface IYield extends IDataObject {
   add(value: Yield | number, provider: string): void;
   clone(): Yield;
